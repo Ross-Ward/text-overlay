@@ -18,7 +18,7 @@
         el("div.rw-field", { style: { margin: 0 } }, el("label.rw-label", null, "Font"),
           sel("font", ["Impact", "Georgia", "system-ui", "Courier New", "Arial Black"], "Impact")),
         el("div.rw-field", { style: { margin: 0 } }, el("label.rw-label", null, "Color / Outline"),
-          el("div.rw-row", null, el("input", { id: "fill", type: "color", value: "#ffffff", oninput: draw }), el("input", { id: "stroke", type: "color", value: "#000000", oninput: draw })))),
+          el("div.rw-row", null, el("input", { id: "fill", "aria-label": "Text color", type: "color", value: "#ffffff", oninput: draw }), el("input", { id: "stroke", "aria-label": "Outline color", type: "color", value: "#000000", oninput: draw })))),
       el("div.rw-row", null,
         el("label.rw-label", { style: { margin: 0 } }, "Size:"), el("input", { id: "size", type: "range", min: "3", max: "20", value: "8", oninput: draw }),
         el("label.rw-label", { style: { margin: 0 } }, "Outline:"), el("input", { id: "ow", type: "range", min: "0", max: "20", value: "8", oninput: draw }),
